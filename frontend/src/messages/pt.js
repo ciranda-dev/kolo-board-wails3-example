@@ -378,7 +378,6 @@ export const pt = {
   'error.request-not-found': 'Esse pedido não existe mais: a pessoa saiu ou o convite terminou.',
   'error.reorder-no-room': 'Não há espaço para colocar aí. Mova para o início ou para o fim.',
   'error.entry-too-large': 'Isso é grande demais para enviar: {cause}.',
-  'error.too-many-invites': 'Você tem {detail} convites ativos. Revogue um ou espere um expirar.',
   'error.invite-ttl-range': 'Escolha quanto tempo o convite dura: pelo menos 1 segundo.',
   'error.activity-limit': 'Peça pelo menos 1 item.',
   'error.invite-uses-range': 'Um convite aceita de 1 a {detail} pessoas.',

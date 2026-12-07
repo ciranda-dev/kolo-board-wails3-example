@@ -378,7 +378,6 @@ export const es = {
   'error.request-not-found': 'Esa solicitud ya no existe: la persona se fue o la invitación terminó.',
   'error.reorder-no-room': 'No hay espacio para ponerla ahí. Muévela al principio o al final.',
   'error.entry-too-large': 'Eso es demasiado grande para enviarlo: {cause}.',
-  'error.too-many-invites': 'Tienes {detail} invitaciones activas. Revoca una o espera a que una caduque.',
   'error.invite-ttl-range': 'Elige cuánto dura la invitación: al menos 1 segundo.',
   'error.activity-limit': 'Pide al menos 1 elemento.',
   'error.invite-uses-range': 'Una invitación admite de 1 a {detail} personas.',

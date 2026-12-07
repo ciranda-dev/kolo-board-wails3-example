@@ -378,7 +378,6 @@ export const en = {
   'error.request-not-found': 'That request is gone: the person left or the invite ended.',
   'error.reorder-no-room': 'There is no room to put it there. Move it to the start or the end instead.',
   'error.entry-too-large': 'That is too large to send: {cause}.',
-  'error.too-many-invites': 'You have {detail} active invites. Revoke one or wait for one to expire.',
   'error.invite-ttl-range': 'Choose how long the invite lasts: at least 1 second.',
   'error.activity-limit': 'Ask for at least 1 item.',
   'error.invite-uses-range': 'An invite takes 1 to {detail} people.',
