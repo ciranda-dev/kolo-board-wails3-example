@@ -17,7 +17,7 @@ func fileText(t *testing.T, path string) string {
 
 func TestDebMetadata(t *testing.T) {
 	s := fileText(t, "build/linux/nfpm/nfpm.yaml")
-	for _, want := range []string{`maintainer: "Ciranda <hello@ciranda.dev>"`, `homepage: "https://kolo.ciranda.dev"`, `license: "Apache-2.0"`} {
+	for _, want := range []string{`maintainer: "Ciranda <hello@ciranda.dev>"`, `homepage: "https://kolo.ciranda.dev"`, `license: "MIT OR Apache-2.0"`} {
 		if !strings.Contains(s, want) {
 			t.Errorf("nfpm.yaml lacks %s", want)
 		}
